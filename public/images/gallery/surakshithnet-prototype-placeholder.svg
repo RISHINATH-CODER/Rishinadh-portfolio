@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="1000" height="680" role="img" aria-label="Demo placeholder for SurakshithNet and Digital Safety Prototyping">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071226"/>
+      <stop offset="100%" stop-color="#091a32"/>
+    </linearGradient>
+    <pattern id="grid7" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#4f9cff" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="680" fill="url(#bg7)"/>
+  <rect width="1000" height="680" fill="url(#grid7)"/>
+  <g stroke="#4f9cff" stroke-width="2" fill="none">
+    <rect x="240" y="160" width="520" height="300" rx="18" fill="#0b1a30" fill-opacity="0.7" stroke-opacity="0.5"/>
+    <line x1="240" y1="215" x2="760" y2="215" stroke-opacity="0.3"/>
+    <circle cx="275" cy="188" r="6" fill="#4ce0e8"/>
+    <circle cx="298" cy="188" r="6" fill="#4f9cff"/>
+    <rect x="285" y="255" width="200" height="160" rx="10" stroke="#4ce0e8" stroke-opacity="0.5"/>
+    <rect x="515" y="255" width="200" height="70" rx="10" stroke="#3fd8a8" stroke-opacity="0.5"/>
+    <rect x="515" y="345" width="200" height="70" rx="10" stroke="#4f9cff" stroke-opacity="0.4"/>
+  </g>
+  <rect x="44" y="44" width="250" height="36" rx="18" fill="#0d1b33" stroke="#4ce0e8" stroke-opacity="0.45"/>
+  <text x="64" y="67" fill="#4ce0e8" font-family="monospace" font-size="14" letter-spacing="2">DEMO PLACEHOLDER · 07</text>
+  <text x="500" y="555" text-anchor="middle" fill="#eef3fb" font-family="system-ui,sans-serif" font-weight="700" font-size="28">SURAKSHITHNET CONCEPT BUILD</text>
+  <text x="500" y="595" text-anchor="middle" fill="#7c93b5" font-family="monospace" font-size="14">Replace with UI mockup or product session photo</text>
+</svg>
+

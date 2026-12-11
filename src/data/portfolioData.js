@@ -26,7 +26,6 @@ export const navItems = [
   { id: 'interests', label: 'Focus' },
   { id: 'capabilities', label: 'Capabilities' },
   { id: 'journey', label: 'Journey' },
-  { id: 'gallery', label: 'Gallery' },
   { id: 'contact', label: 'Contact' },
 ]
 

@@ -12,7 +12,6 @@ import { ProjectsSection } from './sections/ProjectsSection'
 import { InterestsSection } from './sections/InterestsSection'
 import { CapabilitiesSection } from './sections/CapabilitiesSection'
 import { JourneyResearchSection } from './sections/JourneyResearchSection'
-import { GallerySection } from './sections/GallerySection'
 import { ContactSection } from './sections/ContactSection'
 
 function App() {
@@ -60,7 +59,6 @@ function App() {
           <InterestsSection />
           <CapabilitiesSection />
           <JourneyResearchSection />
-          <GallerySection />
           <ContactSection />
         </main>
 
